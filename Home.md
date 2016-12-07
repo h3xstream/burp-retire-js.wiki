@@ -1,7 +1,7 @@
 # Welcome to the burp-retire-js wiki!
 
 ## Maven Plugin
-
+###Basic Usage###
 Example for .pom file:
 `          <plugin>	 `
 	  	`<groupId>com.h3xstream.retirejs</groupId>`
