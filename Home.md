@@ -3,7 +3,8 @@
 ## Maven Plugin
 ###Basic Usage###
 Example for .pom file:
-`	  <plugin>	 
+```	  
+<plugin>	 
 	  	<groupId>com.h3xstream.retirejs</groupId>
 	  	 <artifactId>retirejs-maven-plugin</artifactId>
 	  	 <version>2.1.0</version>
@@ -15,4 +16,5 @@ Example for .pom file:
 	  	 		</goals>
 	  	 	</execution>
 	  	 </executions>
-	  </plugin>`
+	  </plugin>
+```
