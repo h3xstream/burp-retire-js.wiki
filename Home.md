@@ -2,7 +2,7 @@
 
 ## Maven Plugin
 ###Basic Usage###
-Example for .pom file:
+Example for .pom file of project to be scanned in package phase:
 ```	  
 	  <plugin>	 
 	  	<groupId>com.h3xstream.retirejs</groupId>
